@@ -1,0 +1,198 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background-color: #66bb6a;
+    height: 15vh;
+    color: #ffffff;
+    padding: 30px 80px;
+
+    h2 {
+        display: inline-block;
+        width: 40%;
+        padding-left: 160px;
+        margin-top: 40px;
+    }
+
+    nav {
+        width: 40%;
+        display: inline-block;
+        text-align: end;
+
+        a {
+            margin-left: 40px;
+            color: #ffffff;
+            text-decoration: none;
+        }
+    }
+}
+
+.background {
+    height: 70vh;
+    background-image: url("assets/background.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: #ffffff;
+    text-align: center;
+    padding-top: 180px;
+
+    h1 {
+        font-size: 5rem;
+        margin-bottom: 20px;
+        font-family: "DM Serif Display", serif;
+    }
+
+    p {
+        font-size: 2rem;
+        width: 60%;
+        margin: 0 auto 20px auto; // centraliza e corrige o alinhamento
+        text-align: center;
+    }
+
+    button {
+        background-color: #66bb6a;
+        color: #ffffff;
+        border: none;
+        padding: 15px 30px;
+        border-radius: 30px;
+    }
+}
+
+.cards {
+    text-align: center;
+    padding: 40px;
+    background-color: #f1f8e9;
+    font-size: 0;
+}
+
+.card {
+    display: inline-block;
+    vertical-align: top;
+    font-size: 16px;
+    background-color: #ffffff;
+    text-align: center;
+    border-radius: 8px;
+    padding: 15px;
+    width: 22%;
+    margin: 1%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+
+    img {
+        width: 100%;
+        height: auto;
+        margin-bottom: 10px;
+        border-radius: 6px;
+    }
+
+    h3 {
+        font-size: 18px;
+        margin-bottom: 8px;
+        color: #000000;
+    }
+
+    p {
+        font-size: 18px;
+        margin-bottom: 8px;
+        color: #000000;
+    }
+
+    button {
+        background-color: #66bb6a;
+        color: #ffffff;
+        border: none;
+        padding: 8px 15px;
+        border-radius: 30px;
+    }
+}
+
+form {
+    background-color: #e8f5e9;
+    text-align: center;
+    padding-top: 60px; // deixa o título “Cadastre-se” mais abaixo
+    padding-bottom: 40px;
+
+    fieldset {
+        border: none;
+        margin-bottom: 20px;
+    }
+
+    legend {
+        font-size: 2rem;
+        font-weight: bold;
+        color: #2a2a2a;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #767676;
+        margin-bottom: 20px;
+        font-size: 1.2rem;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 5px;
+        margin-left: 25%;
+        text-align: left;
+        font-weight: 500;
+        color: #2a2a2a;
+    }
+
+    input,
+    select {
+        padding: 10px;
+        width: 50%;
+        margin-bottom: 15px;
+        border-radius: 6px;
+        border: 1px solid #ffffff;
+    }
+
+    // ✅ Ajuste do checkbox e texto
+    fieldset:last-of-type {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 0.95rem;
+        color: #2a2a2a;
+        margin: 20px 0;
+
+        input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            margin: 0;
+            accent-color: #4caf50;
+        }
+
+        label {
+            display: inline;
+            margin: 0;
+            padding: 0;
+        }
+
+        span {
+            display: inline;
+            margin-left: 6px;
+        }
+    }
+
+    button {
+        background-color: #66bb6a;
+        color: #ffffff;
+        border: none;
+        border-radius: 30px;
+        padding: 12px 40px;
+        width: 50%;
+        margin-top: 20px;
+    }
+}
+
+footer {
+    background-color: #66bb6a;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px 0;
+}
